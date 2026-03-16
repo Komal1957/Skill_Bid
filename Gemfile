@@ -69,7 +69,7 @@ gem "devise", "~> 4.9.4"
 
 gem "pundit", "~> 2.5"
 
-gem "activeadmin", "~> 3.0"
+gem "activeadmin", "~> 3.5"
 
 gem "dartsass-rails", "~> 0.5.1"
 gem 'letter_opener', '~> 1.8'
